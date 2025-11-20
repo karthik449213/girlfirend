@@ -11,8 +11,10 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
-        <Stack.Screen name="index" options={{ headerShown: false }} />
-        <Stack.Screen name="chat" options={{ headerShown: false }} />
+           <Stack.Screen name="index" options={{ title: "Home" }} />
+      <Stack.Screen name="chat" options={{ title: "Chat" }} />
+      <Stack.Screen name="settings" options={{ title: "Settings" }} />
+
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>

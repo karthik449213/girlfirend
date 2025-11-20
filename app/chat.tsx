@@ -130,7 +130,7 @@ export default function ChatScreen() {
     >
       {/* Header with back link */}
       <ThemedView style={styles.header}>
-        <TouchableOpacity onPress={() => router.back()} style={styles.backLink}>
+        <TouchableOpacity onPress={() => router.push('/')} style={styles.backLink}>
           <ThemedText type="link">← Back to Home</ThemedText>
         </TouchableOpacity>
         <ThemedText type="title" style={styles.title}>
